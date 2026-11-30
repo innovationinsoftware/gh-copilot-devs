@@ -1,6 +1,6 @@
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 
-mcp = FastMCP("hello-mcp")
+mcp = FastMCP("helloMCP")
 
 @mcp.tool()
 def ping() -> str:

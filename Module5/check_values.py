@@ -1,7 +1,7 @@
 def check_value(x):
     message = ""
     magic_number = 10  
-    if (y := magic_number):   
+    if (y = magic_number):   
         if x > y:
             message = f"x is greater than {y}"
         elif x < y:
@@ -11,7 +11,3 @@ def check_value(x):
     else:
         message = "Condition failed"
     return message
-
-print(check_value(5))
-print(check_value(10))
-print(check_value(20))

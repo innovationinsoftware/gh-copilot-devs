@@ -1,3 +1,1 @@
-def normalize_username(name):
-    return name.strip().lower() 
-
+def normalize_username
